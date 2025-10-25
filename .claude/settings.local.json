@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"C:\\Users\\charakaj\\.jdks\\openjdk-21.0.1\\bin\\javac.exe\" \"Day 3\\src\\Plate.java\" \"Day 3\\src\\Mother.java\" \"Day 3\\src\\Child.java\" \"Day 3\\src\\Main.java\" -d \"out\\production\\Day 3\")",
+      "Bash(\"C:\\Users\\charakaj\\.jdks\\openjdk-21.0.1\\bin\\java.exe\" -classpath \"out\\production\\Day 3\" Main)",
+      "Bash(\"C:\\Users\\charakaj\\.jdks\\openjdk-21.0.1\\bin\\javac.exe\" \"Day 3\\src\\Ex2\\Plate.java\" \"Day 3\\src\\Ex2\\MultiSlotPlate.java\" \"Day 3\\src\\Ex2\\SingleSlotPlate.java\" \"Day 3\\src\\Ex2\\Mother.java\" \"Day 3\\src\\Ex2\\Child.java\" \"Day 3\\src\\Main.java\" -d \"out\\production\\Day 3\")",
+      "Bash(\"C:\\Users\\charakaj\\.jdks\\openjdk-21.0.1\\bin\\javac.exe\" \"Day 3\\src\\Ex2\\Plate.java\" \"Day 3\\src\\Ex2\\MultiSlotPlate.java\" \"Day 3\\src\\Ex2\\SingleSlotPlate.java\" \"Day 3\\src\\Ex2\\Mother.java\" \"Day 3\\src\\Ex2\\Child.java\" \"Day 3\\src\\Ex2\\Main.java\" -d \"out\\production\\Day 3\")",
+      "Bash(\"C:\\Users\\charakaj\\.jdks\\openjdk-21.0.1\\bin\\javac.exe\":*)",
+      "Bash(\"C:\\Users\\charakaj\\.jdks\\openjdk-21.0.1\\bin\\java.exe\" --enable-preview -classpath \"out\\production\\Day 3\" Main)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
